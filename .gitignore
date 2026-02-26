@@ -1,0 +1,26 @@
+# ── Virtual environment ──────────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Python cache ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Patient / program data — NEVER commit real roster files ──
+*.xlsx
+*.xls
+*.csv
+
+# ── Generated / local-only files ─────────────────────────────
+*.html
+*.pdf
+.DS_Store
+.claude/
+
+# ── Posit Connect deploy cache ────────────────────────────────
+rsconnect/
+rsconnect-python/
